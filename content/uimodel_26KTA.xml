@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel adoev="2026" csempeMod="MENU" id="26KTA" info="Bevallás a termékdíjátalány-fizetésre jogosult csekély mennyiségű kibocsátó kötelezettek részére 2026. évre" mainDocumentId="26KTA" major="1" minor="0" mukodesiMod="NORMAL" name="26KTA" templateType="single" tipus="BEVALLAS" webDefaultLength="4" webInfo="Bevallás a termékdíjátalány-fizetésre jogosult csekély mennyiségű kibocsátó kötelezettek részére 2026. évre" webName="26KTA" webOnell="false">
+<WebUIModel adoev="2026" csempeMod="MENU" id="26KTA" info="Bevallás a termékdíjátalány-fizetésre jogosult csekély mennyiségű kibocsátó kötelezettek részére 2026. évre" mainDocumentId="26KTA" major="2" minor="0" mukodesiMod="NORMAL" name="26KTA" templateType="single" tipus="BEVALLAS" webDefaultLength="4" webInfo="Bevallás a termékdíjátalány-fizetésre jogosult csekély mennyiségű kibocsátó kötelezettek részére 2026. évre" webName="26KTA" webOnell="false">
     <Form id="26KTA" name="26KTA" webDefaultLength="4" webInfo="Bevallás a termékdíjátalány-fizetésre jogosult csekély mennyiségű kibocsátó kötelezettek részére 2026. évre" webName="26KTA">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -262,6 +262,7 @@
             <CalcId>18627</CalcId>
             <CalcId>18629</CalcId>
             <CalcId>18630</CalcId>
+            <CalcId>18650</CalcId>
             <CalcId>17285</CalcId>
             <Msg>AZ Önellenőrzés menüben található mezők csak abban az esetben tölthetők ki, ha a  Bevallás jellemzői mezőcsoportban található Bevallás jellege mezőben O=Önellenőrzés szerepel! (Hibakód=&lt;M080&gt;)</Msg>
         </Message>
